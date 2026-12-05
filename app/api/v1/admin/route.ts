@@ -89,11 +89,11 @@ export async function POST(req: NextRequest) {
 
     const newApk = new Apk({
       name,
-      image,
+      image: image || "apk_default_icon.webp",
       imagePublicId,
       packageName,
-      publisher,
-      category,
+      publisher: publisher || `https://play.google.com/store/apps/details?id=${packageName}`,
+      category: category || "General",
       // check size already has "MB" or not, if not add "MB" to the size
       size: size ? size.toLowerCase().includes("mb") ? size : `${size} MB` : undefined,
       rating,
@@ -110,11 +110,6 @@ export async function POST(req: NextRequest) {
       screenshotsPublicIds,
       createdby: authResult.user.username,
     });
-
-    if (!publisher) {
-      const publisherUrl = `https://play.google.com/store/apps/details?id=${packageName}`;
-      newApk.publisher = publisherUrl;
-    }
 
     await newApk.save();
 
