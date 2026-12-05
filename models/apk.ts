@@ -2,7 +2,7 @@ import mongoose, { Schema, model } from "mongoose";
 
 const apkSchema = new Schema({
   name: String,
-  image: String,
+  image: {type: String, default: "apk_default_icon.webp" },
   imagePublicId: String,
   packageName: String,
   publisher: String,
@@ -10,7 +10,7 @@ const apkSchema = new Schema({
   size: String,
   rating: Number,
   version: String,
-  platform: String,
+  platform: { type: String, default: "Android" },
   price: String,
   description: String,
   downloadUrl: String,
