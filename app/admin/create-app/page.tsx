@@ -205,7 +205,7 @@ export default function CreateApp() {
                   Category
                 </label>
                 <input
-                  required
+                  // required
                   id="category"
                   type="text"
                   name="category"
@@ -223,7 +223,7 @@ export default function CreateApp() {
                   Platform
                 </label>
                 <input
-                  required
+                  // required
                   id="platform"
                   type="text"
                   name="platform"
@@ -290,7 +290,7 @@ export default function CreateApp() {
                   Price
                 </label>
                 <input
-                  required
+                  // required
                   id="price"
                   type="text"
                   name="price"
