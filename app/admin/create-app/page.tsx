@@ -414,7 +414,7 @@ export default function CreateApp() {
                     Tags (comma separated)
                   </label>
                   <input
-                    required
+                    // required
                     id="tags"
                     type="text"
                     name="tags"
