@@ -137,7 +137,8 @@ export async function DELETE(
     let response; // in case of cloudinary delete error, we will use this to send a response to the client
     // delete images from cloudinary
     try {
-      if (existingApp.imagePublicId) {
+      // if the imagePublicId is not the default image, delete it from cloudinary
+      if (existingApp.imagePublicId && existingApp.imagePublicId !== "https://res.cloudinary.com/eisb73bdosne/image/upload/v1796530218/apk_default_icon_nxy8jf.webp") {
         await cloudinary.uploader.destroy(existingApp.imagePublicId);
       }
 
