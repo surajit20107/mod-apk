@@ -2,7 +2,7 @@ import mongoose, { Schema, model } from "mongoose";
 
 const apkSchema = new Schema({
   name: String,
-  image: {type: String, default: "/apk_default_icon.webp" },
+  image: {type: String, default: "https://res.cloudinary.com/eisb73bdosne/image/upload/v1796530218/apk_default_icon_nxy8jf.webp" },
   imagePublicId: String,
   packageName: String,
   publisher: String,

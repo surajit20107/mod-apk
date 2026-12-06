@@ -89,7 +89,7 @@ export async function POST(req: NextRequest) {
 
     const newApk = new Apk({
       name,
-      image: image || "apk_default_icon.webp",
+      image: image || "https://res.cloudinary.com/eisb73bdosne/image/upload/v1796530218/apk_default_icon_nxy8jf.webp",
       imagePublicId,
       packageName,
       publisher: publisher || `https://play.google.com/store/apps/details?id=${packageName}`,
